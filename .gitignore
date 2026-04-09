@@ -1,0 +1,22 @@
+## .NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+
+## Angular / Node
+node_modules/
+dist/
+.angular/
+*.js.map
+
+## Azure
+.azure/
+local.settings.json
+
+## OS
+.DS_Store
+Thumbs.db
+*.log
